@@ -5,5 +5,6 @@
   "rate_limit_per_second": 3,
   "block_cooldown_seconds": 30,
   "violations_before_block": 2,
+  "repeat_interval_seconds": 5,
   "allowlist": ["trusted-client"]
 }
