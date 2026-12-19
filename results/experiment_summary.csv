@@ -1,0 +1,5 @@
+experiment,events,allowed,rate_limited,blocked,alerted_sources,detection_seconds,legitimate_success,attack_mitigation,false_positives,fp_rate,false_negatives,fn_rate
+A Normal,135,135,0,0,0,N/A,100.00%,N/A,0,0.00%,0,N/A
+B Flash crowd,210,201,9,0,3,N/A,95.71%,N/A,9,4.29%,0,N/A
+C Mixed,510,160,50,300,3,2.5,100.00%,87.50%,0,0.00%,50,12.50%
+D Tuned,510,152,58,300,3,1.5,99.09%,89.25%,1,0.91%,43,10.75%
